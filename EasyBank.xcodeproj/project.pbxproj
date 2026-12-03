@@ -949,7 +949,7 @@
 			repositoryURL = "https://github.com/GKObakhidze/E2E-Studio-SDK.git";
 			requirement = {
 				kind = upToNextMajorVersion;
-				minimumVersion = 0.3.4;
+				minimumVersion = 0.3.5;
 			};
 		};
 		60E214852C3163B90054FDD3 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */ = {

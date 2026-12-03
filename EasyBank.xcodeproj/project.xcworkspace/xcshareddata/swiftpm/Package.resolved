@@ -24,8 +24,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/GKObakhidze/E2E-Studio-SDK.git",
       "state" : {
-        "revision" : "cc266fd4cf4f3f8a985756f9212b3318991e3ee9",
-        "version" : "0.3.3"
+        "revision" : "b0a45e7bb5d46ae1be8d8f04d27d0a5887404505",
+        "version" : "0.3.4"
       }
     },
     {
